@@ -1,4 +1,4 @@
-[github.com/timihaji/claude-warmup-app](https://github.com/timihaji/claude-warmup-app)
+**[Live demo](https://timihaji.github.io/claude-warmup-app/)** &nbsp;·&nbsp; [github.com/timihaji/claude-warmup-app](https://github.com/timihaji/claude-warmup-app)
 
 ---
 
