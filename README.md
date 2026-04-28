@@ -6,8 +6,6 @@
 
 A local desktop app that automatically fires warmup pings into Claude Code sessions on a schedule, keeping your 5-hour usage window active.
 
-![Terminal UI](https://github.com/timihaji/claude-warmup-app/raw/main/web/dist/screenshot.png)
-
 ## What it does
 
 Claude Code usage windows last 5 hours from the first ping. This app lets you schedule recurring warmup pings so the window stays open during your workday — no manual intervention needed.
